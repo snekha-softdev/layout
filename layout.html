@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>youtube</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .gridtemplete{
+            display: grid;
+            grid-template-columns: 20% 80%;
+            grid-template-rows: 10% 10% 80%;
+            gap: 5px;
+            text-align: center;
+            grid-template-areas:
+            "nav nav nav nav"
+            "sidebar option option option"
+            "sidebar content content content";
+            height: 100vh;
+        }
+        .nav{
+            grid-area: nav;
+            background-color: red;
+            border: 2px solid #051809;
+        }
+        .option{
+            grid-area: option;
+            background-color: rgb(210, 83, 174);
+            border: 2px solid #051809;
+        }
+        .sidebar{
+            grid-area: sidebar;
+            width: 100%;
+            background-color: rgb(159, 203, 211);
+            border: 2px solid #051809;
+        }
+        .content{
+            grid-area: content;
+            background-color: rgb(179, 179, 179);
+            border: 2px solid #051809;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="gridtemplete">
+    <div class="nav">this is the navigation</div>
+    <div class="option">this is option </div>
+    <div class="sidebar">this is side bar</div>
+    <div class="content">this is main content</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+body{
+    background-image: url(particle-lines-futuristic-gradient-background_53876-104053.jpg);
+    background-repeat: repeat-y;
+    background-size: cover;
+}
+.form-container input[type=text], .form-container input[type=email] {
+
+          width: 100%;
+          padding: 12px 20px;
+          margin: 8px 0;
+          display: inline-block;
+          border: 1px solid #ccc;
+          box-sizing: border-box;
+          border-radius: 12PX;
+        }
+
+        .form-container textarea {
+          width: 100%;
+          padding: 12px 20px;
+          margin: 8px 0;
+          display: inline-block;
+          border: 1px solid #ccc;
+          box-sizing: border-box;
+          border-radius: 12PX;
+        }
+
+        .form-container select { 
+          width: 100%;
+          padding: 12px 20px;
+          margin: 8px 0;
+          display: inline-block;
+          border: 1px solid #ccc;
+          box-sizing: border-box;
+          border-radius: 12PX;
+        }
+
+        .form-container button {
+          background-color: #4CAF50;
+          color: white;
+          padding: 14px 20px;
+          margin: 8px 0;
+          border: none;
+          cursor: pointer;
+          width: 100%;
+          border-radius: 12PX;
+        }
+    
+
+        .form-container button:hover {
+          opacity: 0.8;
+        }
+        .form-container {
+          width: 300px;
+          margin: 0 auto;
+          padding: 20px;
+          background-color: #f1f1f1;
+          border-radius: 12PX;
+          background-color: rgb(220, 220, 247);
+        }
+        h2 {
+            text-align: center;
+        }
